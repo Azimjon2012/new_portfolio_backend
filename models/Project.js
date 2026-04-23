@@ -6,6 +6,10 @@ const projectSchema = new mongoose.Schema({
   image: String,
   github: String,
   live: String,
+
+  // ✅ ДОБАВИЛИ
+  likes: [{ type: String }],
+  dislikes: [{ type: String }],
 });
 
 export default mongoose.model("Project", projectSchema);
